@@ -1,1 +1,1 @@
-rootProject.name = "giapha"
+rootProject.name = "familytree"

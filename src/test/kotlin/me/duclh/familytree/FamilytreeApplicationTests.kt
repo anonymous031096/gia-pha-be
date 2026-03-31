@@ -1,10 +1,10 @@
-package me.duclh.giapha
+package me.duclh.familytree
 
 import org.junit.jupiter.api.Test
 import org.springframework.boot.test.context.SpringBootTest
 
 @SpringBootTest
-class GiaphaApplicationTests {
+class FamilytreeApplicationTests {
 
 	@Test
 	fun contextLoads() {

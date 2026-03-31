@@ -1,11 +1,11 @@
-package me.duclh.giapha
+package me.duclh.familytree
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
 
 @SpringBootApplication
-class GiaphaApplication
+class FamilytreeApplication
 
 fun main(args: Array<String>) {
-	runApplication<GiaphaApplication>(*args)
+	runApplication<FamilytreeApplication>(*args)
 }
